@@ -12,3 +12,31 @@ a. ein kurzer Abriss der Ideen, Ansätze und Ziele.
 b. ein Überblick auf die Mitmacher
 c. eine Map - zur Visualisierung des Netzwerks 
 d. eine Aufforderung zum Mitmachen. 
+
+
+
+
+
+
+zur Syntax - Markup: hier ein Guide
+
+https://github.github.com/gfm/#tables-extension-
+
+| f\|oo  |
+| ------ |
+| b `\|` az |
+| b **\|** im |
+
+
+
+Example 199
+| abc | defghi |
+:-: | -----------:
+bar | baz
+
+
+
+
+| foo | bar |
+| --- | --- |
+| baz | bim |
