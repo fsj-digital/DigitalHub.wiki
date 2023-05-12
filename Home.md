@@ -37,6 +37,12 @@ bar | baz
 
 
 
+| foo | bar | foo | bar |
+| --- | --- | baz | bim |
+
+
+
+
 | foo | bar |
 | --- | --- |
 | baz | bim |
