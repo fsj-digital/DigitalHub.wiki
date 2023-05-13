@@ -1,3 +1,6 @@
+
+
+
 Welcome to the DigitalHub wiki!
 
 ...das ist die Projektseite - die Wikiseite für das Projekt DigitalerHub
@@ -16,15 +19,19 @@ d. eine Aufforderung zum Mitmachen.
 
 
 
-https://ozh.github.io/ascii-tables/
 
+zum **Technischen**: allgeimeine Hilfstexte bauen: 
+
+
+das dann ganz unten auf der Seite anfügen:
+
+https://ozh.github.io/ascii-tables/
 
 |               Col1               |  Col2   |          Col3          | Numeric Column |
 |----------------------------------|---------|------------------------|----------------|
 | Value 1                          | Value 2 | 123                    |           10.0 |
 | Separate                         | cols    | with a tab or 4 spaces |       -2,027.1 |
 | This is a row with only one cell |         |                        |                |
-
 
 
 
