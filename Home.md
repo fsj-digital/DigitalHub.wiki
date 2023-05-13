@@ -63,3 +63,10 @@ bar | baz
 | foo | bar |
 | --- | --- |
 | baz | bim |
+
+
+**Hilfeseiten: **
+
+Manuals usw. usf. 
+found this https://ozh.github.io/ascii-tables/
+out this: https://github.github.com/gfm/#tables-extension-
