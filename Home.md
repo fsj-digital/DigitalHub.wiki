@@ -44,11 +44,11 @@ Das Online-Meeting – mit verschiedenen Räume:
 
 
 
-|               Col1               |  Col2   |          Col3          | Numeric Column |
+|               Part1              |  Part2  |          Part3         | Part4          |
 |----------------------------------|---------|------------------------|----------------|
-| Value 1                          | Value 2 | 123                    |           10.0 |
-| Separate                         | cols    | with a tab or 4 spaces |       -2,027.1 |
-| This is a row with only one cell |         |                        |                |
+|    Beginn im Plenum:             | Aufriss | Netzwerkprojekt 1      |   Plenum       |
+|    allgem. Einführung ins        |         | Netzwerkprojekt 2      |                |
+|         Thema                    |         | Netzwerkprojekt 3      |                |
 
 
 
@@ -56,7 +56,12 @@ Das Online-Meeting – mit verschiedenen Räume:
 
 Am Ende der Sitzung können wir gemeinsam überlegen, wie es weitergeht – und ob man in einer praktischen Umsetzung ein kleines Netzwerk von beteiligten Schulen einrichtet. Dies könnte im Sinne eines sog. Minimum Viable Products ein mit möglichst wenig Entwicklungsaufwand hergestelltes Netzwerk darstellen, um einen ersten Test zu ermöglichen. [2](https://github.com/fsj-digital/DigitalHub/wiki/Home/_edit#sdfootnote2sym)
 
-zum **Technischen**: allgeimeine Hilfstexte bauen: 
+
+
+
+
+
+zum **Technischen**: allgeimeinen Hilfstexte bauen: 
 
 
 das dann ganz unten auf der Seite anfügen:
@@ -75,30 +80,10 @@ zur Syntax - Markup: hier ein Guide
 
 https://github.github.com/gfm/#tables-extension-
 
-| f\|oo  |
-| ------ |
-| b `\|` az |
-| b **\|** im |
-
-
-
-Example 199
-| abc | defghi |
-:-: | -----------:
-bar | baz
-
-
-
-
 | foo | bar | foo | bar |
 | --- | --- | baz | bim |
 
 
-
-
-| foo | bar |
-| --- | --- |
-| baz | bim |
 
 
 **Hilfeseiten: **
