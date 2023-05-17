@@ -7,8 +7,7 @@
 
 
 
-
-Welcome to the DigitalHub wiki!
+Herzlich Willkommen zum DigitalHub wiki!
 
 ...das ist die Projektseite - die Wikiseite für das Projekt DigitalerHub
 
@@ -23,9 +22,30 @@ b. ein Überblick auf die Mitmacher
 c. eine Map - zur Visualisierung des Netzwerks 
 d. eine Aufforderung zum Mitmachen. 
 
+Digital Innovation Hub - das Projekt kommt demnächst mit einem Online-Meeting:_
+
+Das Meeting im Juni - steht unter dem Motto  **Schulen, vernetzt euch!**
+
+Der Austausch mit anderen Schulen beflügelt die Schulentwicklung, das beweisen die zahlreichen Netzwerke. Doch wie erfährt man von ihnen, wie findet man die passenden Partner, Akteure – wie ein Netzwerk, das das bietet, was man sucht.  Schulen – vernetzt euch, dieses Postulat ist handlungsleitend für unsere Projekt – digitaler Hub im Feld von Schulen. Zu einer ersten Onlinesitzung laden wir ein am 21. Juni: 
 
 
+eingeladen sind Vertreter mehrerer Schulnetzwerkprojekte: 
+- Dr. Niki Sarantidou (Mint-EC-Netzwerk)
+- weitere Anfragen laufen derzeit - z.B. auch an Stephan Kallauch und die KA Technika /Mint-Projekte (Link) 
+- Jakob Jörg Ka: (Cyberforum / DiH Beispiele)
+sowie weiterer Netzwerke aus dem Digital-hub-Bereich: 
+- Bruchsaler Hubwerk01 
+- und ggf. noch weitere Best Practice Beispiele... Walldorf etc. etx.- 
 
+die Struktur des Meetings am 21. Juni: 
+
+Nach einer Vorstellung der diversen Netzwerke kann in Breakoutrooms diskutiert werden – können nähere Erfahrungen ausgetauscht werden. Dann kann man im Plenum wieder zusammenkommen. 
+
+Das Online-Meeting – mit verschiedenen Räume: 
+
+[1](https://github.com/fsj-digital/DigitalHub/wiki/Home/_edit#sdfootnote1sym) 
+
+Am Ende der Sitzung können wir gemeinsam überlegen, wie es weitergeht – und ob man in einer praktischen Umsetzung ein kleines Netzwerk von beteiligten Schulen einrichtet. Dies könnte im Sinne eines sog. Minimum Viable Products ein mit möglichst wenig Entwicklungsaufwand hergestelltes Netzwerk darstellen, um einen ersten Test zu ermöglichen. [2](https://github.com/fsj-digital/DigitalHub/wiki/Home/_edit#sdfootnote2sym)
 
 zum **Technischen**: allgeimeine Hilfstexte bauen: 
 
