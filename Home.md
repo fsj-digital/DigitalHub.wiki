@@ -6,7 +6,6 @@
 
 
 
-
 Herzlich Willkommen zum DigitalHub wiki!
 
 ...das ist die Projektseite - die Wikiseite für das Projekt DigitalerHub
