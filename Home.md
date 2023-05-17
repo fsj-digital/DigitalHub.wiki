@@ -40,7 +40,7 @@ die Struktur des Meetings am 21. Juni:
 
 Nach einer Vorstellung der diversen Netzwerke kann in Breakoutrooms diskutiert werden – können nähere Erfahrungen ausgetauscht werden. Dann kann man im Plenum wieder zusammenkommen. 
 
-Das Online-Meeting – mit verschiedenen Räume: 
+Das Online-Meeting – mit verschiedenen Räumen: 
 
 
 
