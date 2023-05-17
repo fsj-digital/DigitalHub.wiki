@@ -42,6 +42,16 @@ Nach einer Vorstellung der diversen Netzwerke kann in Breakoutrooms diskutiert w
 
 Das Online-Meeting – mit verschiedenen Räume: 
 
+
+
+|               Col1               |  Col2   |          Col3          | Numeric Column |
+|----------------------------------|---------|------------------------|----------------|
+| Value 1                          | Value 2 | 123                    |           10.0 |
+| Separate                         | cols    | with a tab or 4 spaces |       -2,027.1 |
+| This is a row with only one cell |         |                        |                |
+
+
+
 [1](https://github.com/fsj-digital/DigitalHub/wiki/Home/_edit#sdfootnote1sym) 
 
 Am Ende der Sitzung können wir gemeinsam überlegen, wie es weitergeht – und ob man in einer praktischen Umsetzung ein kleines Netzwerk von beteiligten Schulen einrichtet. Dies könnte im Sinne eines sog. Minimum Viable Products ein mit möglichst wenig Entwicklungsaufwand hergestelltes Netzwerk darstellen, um einen ersten Test zu ermöglichen. [2](https://github.com/fsj-digital/DigitalHub/wiki/Home/_edit#sdfootnote2sym)
