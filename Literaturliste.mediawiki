@@ -200,6 +200,18 @@ Arnoud De Meyer; Singapore Management University
 '''Abstract:''' Changes in the global environment are generating opportunities for companies to build advantage by creating loosely coupled networks or ecosystems. Ecosystems are larger, more diverse, and more fluid than a traditional set of bilateral partnerships or complementors. By leveraging ecosystems, companies can deliver complex solutions while maintaining corporate focus. This article describes six keys to unlock ecosystem advantage: pinpointing where value is created, defining an architecture of differentiated partner roles, stimulating complementary partner investments, reducing the transaction costs, facilitating joint learning across the network, and engineering effective ways to capture profit.
 
 
+
+'''The Rise of the Knowledge Broker : Morgan MeyerView all authors and affiliations'''
+Volume 32, Issue 1 https://doi.org/10.1177/10755470093597
+
+'''Abstract'''
+Knowledge brokers are people or organizations that move knowledge around and create connections between researchers and their various audiences. This commentary reviews some of the literature on knowledge brokering and lays out some thoughts on how to analyze and theorize this practice. Discussing the invisibility and interstitiality of knowledge brokers, the author argues that social scientists need to analyze more thoroughly their practices, the brokering devices they use, and the benefits and drawbacks of their double peripherality. The author also argues that knowledge brokers do not only move knowledge, but they also produce a new kind of knowledge: brokered knowledge.
+Link: https://journals.sagepub.com/doi/abs/10.1177/1075547009359797?journalCode=scxb
+
+
+
+
+
 '''Links;''' 
 https://wiki.openstreetmap.org/wiki/User:Tagtheworld/_Digital_Hubs :
 
